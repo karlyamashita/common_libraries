@@ -63,7 +63,7 @@ void UART_DMA_ParseCircularBuffer(UART_DMA_Struct_t *msg)
         data = msg->rx.msgQueue[msg->rx.rxQueuePtr.index_IN].data;
 
         /* Binary packet processing */
-        if(msg->rx.uartType == UART_BINARY)
+        if(msg->uartType == UART_BINARY)
         {
             /* Check valid packet size */
             if((packetSize < 2) || (packetSize > 256) || (packetSize & 1))

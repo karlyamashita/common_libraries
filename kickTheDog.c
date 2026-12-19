@@ -17,7 +17,13 @@ TimeoutCalculation((hwwdg.Init.Counter - hwwdg.Init.Window) + 1) + 1
   hwwdg.Init.EWIMode = WWDG_EWI_DISABLE;
 
 */
-void KickTheDog(void) {
+void KickTheDog(void) 
+{
+	HAL_IWDG_Refresh(&hwwdg);
+}
+
+void KickTheDog_Windowed(void) 
+{
 	HAL_WWDG_Refresh(&hwwdg);
 }
 

@@ -43,6 +43,9 @@ void GetErrorString(int errorCode, char *str){
     case VALUE_NOT_VALID:
         strcpy(str, "ERROR-Value not valid");
         break;
+    case UART_TX_QUEUE_FULL:
+    	strcpy(str, "ERROR-UART TX QUEUE Full");
+    	break;
 
     case ERR_1:
         strcpy(str, "ERROR-DEBUG 1");

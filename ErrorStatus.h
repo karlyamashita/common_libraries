@@ -31,6 +31,7 @@ enum {
     COMMAND_UNKNOWN,
     VALUE_OUT_OF_RANGE,
     VALUE_NOT_VALID,
+	UART_TX_QUEUE_FULL,
 
     // for debug
     ERR_1 = 200,
